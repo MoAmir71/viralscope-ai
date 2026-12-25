@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ViralScope AI — Understand Viral Content. Discover Opportunities. Grow Smarter.</title>
+<meta name="description" content="AI-powered social media intelligence for creators: Viral DNA Analyzer, Originality Risk Checker, Growth Doctor, Video Repurposing, Trend Opportunity Finder.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="top"><div class="logo">◉ ViralScope <span>AI</span></div><nav><a href="#analyzer">Analyzer</a><a href="#modules">Modules</a><a href="#pricing">Pricing</a><a href="#projects">Projects</a></nav><button class="btn" onclick="document.getElementById('analyzer').scrollIntoView({behavior:'smooth'})">Analyze a video</button></header>
+
+<section class="hero"><h1>Understand Viral Content.<br>Discover Opportunities.<br><span>Grow Smarter.</span></h1>
+<p>Upload a video and get a real, explainable report — hook, pacing, scenes, audio and originality signals measured from your actual file. No fabricated analytics, ever.</p>
+<div class="badges"><span>Facebook Reels</span><span>YouTube Shorts</span><span>Instagram</span><span>TikTok</span></div></section>
+
+<div class="layout"><aside>
+<a href="#dashboard">▦ Dashboard</a><a href="#analyzer">🧬 Viral DNA Analyzer</a><a href="#originality">🛡 Originality Checker</a><a href="#growth">🩺 Growth Doctor</a><a href="#repurpose">♻ Video Repurposing</a><a href="#trend">📈 Trend Finder</a><a href="#projects">🗂 My Projects</a><a href="#pricing">💳 Subscription</a><a href="#settings">⚙ Settings</a>
+</aside><main>
+
+<section id="dashboard" class="card"><h2>Dashboard</h2><div class="stats">
+<div><b id="statProjects">0</b><small>Videos analyzed</small></div>
+<div><b id="statAvg">—</b><small>Avg engagement score</small></div>
+<div><b>Free</b><small>Current plan</small></div>
+<div><b id="statCredits">3</b><small>Analyses left (Free)</small></div></div>
+<p class="muted">Recommended next action: analyze your best-performing video, then run the Originality Checker before publishing.</p></section>
+
+<section id="analyzer" class="card"><h2>🧬 Viral DNA Analyzer</h2>
+<p class="muted">Real processing in your browser: metadata, frame extraction, scene-cut detection, motion & brightness analysis, audio loudness/silence. Scores are transparent heuristics — not guaranteed performance, and not real audience retention.</p>
+<input type="file" id="videoFile" accept="video/mp4,video/quicktime,video/webm">
+<video id="preview" controls playsinline></video>
+<div id="progress" class="muted"></div>
+<div id="report"></div>
+<canvas id="frameCanvas" width="160" height="90" hidden></canvas></section>
+
+<section id="originality" class="card"><h2>🛡 Content Originality Risk Checker</h2>
+<p class="muted">Uses the last analyzed video's frames: repeated-frame ratio, duplicate sections, static/slideshow detection. Advisory only — not an official copyright checker, no monetization guarantee.</p>
+<button class="btn" id="runOriginality">Run originality check on last video</button><div id="origReport"></div></section>
+
+<section id="growth" class="card"><h2>🩺 Creator Growth Doctor</h2>
+<p class="muted">Import your real analytics CSV (columns: title,views,likes,comments,shares). We never ask for social passwords.</p>
+<input type="file" id="csvFile" accept=".csv"><div id="growthReport"></div></section>
+
+<section id="repurpose" class="card"><h2>♻ One Video, Every Platform</h2>
+<label>Video topic <input id="topic" placeholder="e.g. giant ship loses power"></label>
+<label>Language <select id="lang"><option>English</option><option>Hindi</option><option>Spanish</option></select></label>
+<button class="btn" id="genPack">Generate platform package</button>
+<div id="packReport"></div></section>
+
+<section id="trend" class="card"><h2>📈 Trend Opportunity Finder</h2>
+<p class="muted">Enter a trend you observed (we don't invent live trends). Get an explainable opportunity score.</p>
+<label>Trend name <input id="trendName" placeholder="e.g. ship mechanism explainers"></label>
+<label>Growth signal (0-10) <input type="number" id="trendGrowth" min="0" max="10" value="7"></label>
+<label>Competition (0-10) <input type="number" id="trendComp" min="0" max="10" value="4"></label>
+<label>Saturation (0-10) <input type="number" id="trendSat" min="0" max="10" value="3"></label>
+<label>Audience interest (0-10) <input type="number" id="trendAud" min="0" max="10" value="8"></label>
+<button class="btn" id="scoreTrend">Score opportunity</button><div id="trendReport"></div></section>
+
+<section id="projects" class="card"><h2>🗂 My Projects</h2><div id="projectList"></div>
+<button class="btn ghost" id="clearProjects">Delete all local projects</button></section>
+
+<section id="pricing" class="card"><h2>💳 Subscription</h2><div class="plans" id="modules">
+<div><h3>Free</h3><b>$0</b><p>3 analyses/month<br>Basic reports</p></div>
+<div><h3>Starter</h3><b>$9/mo</b><p>30 analyses<br>Repurposing</p></div>
+<div><h3>Pro</h3><b>$19/mo</b><p>100 analyses<br>Advanced reports</p></div>
+<div><h3>Agency</h3><b>$49/mo</b><p>Team + client reports</p></div></div>
+<p class="muted">Proposed prices, not validated. Payment integration requires a provider account (see README) — no fake checkout.</p></section>
+
+<section id="settings" class="card"><h2>⚙ Settings &amp; honesty</h2>
+<p class="muted">Phase 1 runs fully in-browser; your videos never leave your device. Cloud AI analysis, accounts, payments and platform APIs need credentials listed in README.md.</p></section>
+
+</main></div>
+<footer>ViralScope AI — heuristic analysis, not guaranteed virality or monetization.</footer>
+<script src="app.js"></script></body></html>
